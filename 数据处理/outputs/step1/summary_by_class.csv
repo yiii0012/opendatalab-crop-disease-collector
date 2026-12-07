@@ -1,0 +1,32 @@
+﻿数据源,原始类别,统一类别,作物,train,test,未划分,合计
+PlantDoc,Apple Scab Leaf,Apple scab,Apple,83,10,0,93
+PlantDoc,Apple leaf,Apple healthy,Apple,82,9,0,91
+PlantDoc,Apple rust leaf,Apple rust,Apple,79,10,0,89
+PlantDoc,Bell_pepper leaf spot,Bell pepper spot,Bell pepper,62,9,0,71
+PlantDoc,Bell_pepper leaf,Bell pepper healthy,Bell pepper,53,8,0,61
+PlantDoc,Blueberry leaf,Blueberry healthy,Blueberry,106,11,0,117
+PlantDoc,Cherry leaf,Cherry healthy,Cherry,47,10,0,57
+PlantDoc,Corn leaf blight,Corn leaf blight,Corn,180,12,0,192
+PlantDoc,Corn rust leaf,Corn rust,Corn,106,10,0,116
+PlantDoc,Corn Gray leaf spot,Corn gray leaf spot,Corn,64,4,0,68
+PlantDoc,grape leaf,Grape healthy,Grape,57,12,0,69
+PlantDoc,grape leaf black rot,Grape black rot,Grape,56,8,0,64
+PlantDoc,Peach leaf,Peach healthy,Peach,103,9,0,112
+PlantDoc,Potato leaf early blight,Potato early blight,Potato,109,8,0,117
+PlantDoc,Potato leaf late blight,Potato late blight,Potato,97,8,0,105
+PlantDoc,Raspberry leaf,Raspberry healthy,Raspberry,112,7,0,119
+RiceLeaf,Bacterial leaf blight,Rice bacterial leaf blight,Rice,0,0,160,160
+RiceLeaf,Brown spot,Rice brown spot,Rice,0,0,160,160
+RiceLeaf,Leaf smut,Rice leaf smut,Rice,0,0,160,160
+PlantDoc,Soyabean leaf,Soybean healthy,Soybean,57,8,0,65
+PlantDoc,Squash Powdery mildew leaf,Squash powdery mildew,Squash,124,6,0,130
+PlantDoc,Strawberry leaf,Strawberry healthy,Strawberry,88,8,0,96
+PlantDoc,Tomato Septoria leaf spot,Tomato Septoria leaf spot,Tomato,140,11,0,151
+PlantDoc,Tomato leaf late blight,Tomato late blight,Tomato,101,10,0,111
+PlantDoc,Tomato leaf bacterial spot,Tomato bacterial spot,Tomato,101,9,0,110
+PlantDoc,Tomato mold leaf,Tomato mold,Tomato,85,6,0,91
+PlantDoc,Tomato Early blight leaf,Tomato early blight,Tomato,79,9,0,88
+PlantDoc,Tomato leaf yellow virus,Tomato yellow leaf curl virus,Tomato,70,6,0,76
+PlantDoc,Tomato leaf,Tomato healthy,Tomato,55,8,0,63
+PlantDoc,Tomato leaf mosaic virus,Tomato mosaic virus,Tomato,44,10,0,54
+PlantDoc,Tomato two spotted spider mites leaf,Tomato spider mites,Tomato,2,0,0,2

@@ -1,0 +1,40 @@
+{
+  "project_name": "农产品叶片病害识别数据集构建",
+  "seed": 42,
+  "clean_min_class": 20,
+  "c3_min_total": 60,
+  "small_train_cap": 30,
+  "small_val_cap": 6,
+  "small_test_cap": 6,
+  "c4_train_cap": 24,
+  "c5_train_target": 40,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "final_size": 224,
+  "sources": [
+    {
+      "name": "PlantDoc",
+      "kind": "split_folder",
+      "root": "C:\\Users\\Administrator\\Downloads\\PlantDoc-Dataset-master\\PlantDoc-Dataset-master",
+      "enabled": true,
+      "note": "田间拍摄，13 种作物，官方 train/test 划分"
+    },
+    {
+      "name": "RiceLeaf",
+      "kind": "class_folder",
+      "root": "C:\\Users\\Administrator\\Downloads\\3-class-riceleafdisease",
+      "enabled": true,
+      "note": "水稻 3 类，每类 40 张原图 + 3 个几何变体，按原图分组划分",
+      "group_suffixes": [
+        "_flip_rotate_90",
+        "_flip",
+        "_rotate_90"
+      ]
+    }
+  ],
+  "paths": {
+    "data": "data",
+    "outputs": "outputs",
+    "reports": "reports"
+  }
+}

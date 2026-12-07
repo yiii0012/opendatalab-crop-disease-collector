@@ -1,0 +1,55 @@
+{
+  "数据源数量": 2,
+  "数据源": [
+    "PlantDoc",
+    "RiceLeaf"
+  ],
+  "图片总数": 3058,
+  "可读图片数": 3058,
+  "不可读图片数": 0,
+  "不可读文件": [],
+  "类别总数": 31,
+  "作物种类数": 14,
+  "重复文件组数": 12,
+  "重复文件数": 24,
+  "标签冲突重复组数": 9,
+  "跨划分重复组数": 11,
+  "扩展名与真实格式不一致数": 6,
+  "非RGB图片数": 11,
+  "短边小于224的图片数": 187,
+  "极端长宽比图片数(>3或<1/3)": 412,
+  "训练样本过少的类别": {
+    "Tomato spider mites": 2
+  },
+  "分辨率_最小宽高": [
+    71,
+    69
+  ],
+  "分辨率_中位宽高": [
+    897.0,
+    750.0
+  ],
+  "分辨率_最大宽高": [
+    6000,
+    6000
+  ],
+  "文件大小_最小KB": 2.8,
+  "文件大小_中位KB": 131.55,
+  "文件大小_最大KB": 12280.3,
+  "类别覆盖检查": {
+    "PlantDoc:test": {
+      "missing_vs_train": [
+        "Tomato spider mites"
+      ],
+      "extra_vs_train": []
+    },
+    "PlantDoc:train": {
+      "missing_vs_train": [],
+      "extra_vs_train": []
+    }
+  },
+  "数据源路径": {
+    "PlantDoc": "C:\\Users\\Administrator\\Downloads\\PlantDoc-Dataset-master\\PlantDoc-Dataset-master",
+    "RiceLeaf": "C:\\Users\\Administrator\\Downloads\\3-class-riceleafdisease"
+  }
+}

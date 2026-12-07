@@ -1,0 +1,26 @@
+﻿record_a,label_a,split_a,record_b,label_b,split_b,distance
+plantdoc_71bb3f8264,Tomato late blight,test,plantdoc_f1701ac8b7,Tomato late blight,train,0
+plantdoc_581bd313ee,Bell pepper spot,train,plantdoc_324a9d694c,Bell pepper spot,val,0
+plantdoc_03471392f4,Tomato bacterial spot,test,plantdoc_78e5120d40,Tomato bacterial spot,train,0
+plantdoc_3e14528441,Corn leaf blight,train,plantdoc_e623693894,Corn leaf blight,val,0
+plantdoc_9d47dde22c,Raspberry healthy,train,plantdoc_579a1aa0c6,Raspberry healthy,val,0
+plantdoc_5e7d02479e,Potato late blight,train,plantdoc_f1ffb60268,Tomato late blight,val,0
+plantdoc_45c28e606d,Corn leaf blight,train,plantdoc_5230609d6e,Corn leaf blight,val,0
+plantdoc_d527d69b83,Tomato early blight,train,plantdoc_e829f347b0,Potato early blight,val,0
+plantdoc_cc96a78fee,Tomato late blight,train,plantdoc_a035219b31,Tomato early blight,val,0
+plantdoc_3c75c12e34,Tomato Septoria leaf spot,train,plantdoc_9041ce3fb3,Tomato early blight,val,0
+plantdoc_d527d69b83,Tomato early blight,train,plantdoc_9299b55ac1,Tomato early blight,val,0
+plantdoc_ff4897a460,Tomato early blight,train,plantdoc_03c6180ad1,Tomato early blight,val,3
+riceleaf_972590f606,Rice leaf smut,test,riceleaf_b79b113cd9,Rice brown spot,train,3
+riceleaf_62db23097e,Rice leaf smut,test,riceleaf_79896d8423,Rice brown spot,train,3
+riceleaf_774c606080,Rice bacterial leaf blight,test,riceleaf_cc81ab2c8d,Rice leaf smut,train,4
+plantdoc_7a08c90d1d,Peach healthy,test,riceleaf_4b3986165b,Rice leaf smut,train,4
+riceleaf_a6723e7f0a,Rice bacterial leaf blight,train,riceleaf_8817095ef5,Rice brown spot,val,4
+riceleaf_a6723e7f0a,Rice bacterial leaf blight,train,riceleaf_5a57f6d2ae,Rice brown spot,val,4
+riceleaf_3ffecb931b,Rice bacterial leaf blight,train,riceleaf_e2c56de71d,Rice leaf smut,val,4
+riceleaf_3ffecb931b,Rice bacterial leaf blight,train,riceleaf_2ae0794637,Rice leaf smut,val,4
+plantdoc_7a08c90d1d,Peach healthy,test,riceleaf_1d43200487,Rice leaf smut,train,4
+riceleaf_d6008967c2,Rice bacterial leaf blight,train,riceleaf_8817095ef5,Rice brown spot,val,4
+riceleaf_c981176ec8,Rice bacterial leaf blight,train,riceleaf_e2c56de71d,Rice leaf smut,val,4
+riceleaf_d6008967c2,Rice bacterial leaf blight,train,riceleaf_5a57f6d2ae,Rice brown spot,val,4
+riceleaf_c981176ec8,Rice bacterial leaf blight,train,riceleaf_2ae0794637,Rice leaf smut,val,4

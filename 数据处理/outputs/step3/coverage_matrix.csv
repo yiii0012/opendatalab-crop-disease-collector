@@ -1,0 +1,31 @@
+﻿label,crop,test,train,val,total
+Apple scab,Apple,10,71,12,93
+Apple healthy,Apple,9,70,12,91
+Apple rust,Apple,10,67,12,89
+Bell pepper spot,Bell pepper,9,53,9,71
+Bell pepper healthy,Bell pepper,8,45,8,61
+Blueberry healthy,Blueberry,10,90,16,116
+Cherry healthy,Cherry,10,40,7,57
+Corn leaf blight,Corn,10,152,27,189
+Corn rust,Corn,10,90,16,116
+Corn gray leaf spot,Corn,3,53,9,65
+Grape healthy,Grape,12,48,9,69
+Grape black rot,Grape,8,48,8,64
+Peach healthy,Peach,9,88,15,112
+Potato early blight,Potato,6,88,16,110
+Potato late blight,Potato,5,81,14,100
+Raspberry healthy,Raspberry,7,95,17,119
+Rice bacterial leaf blight,Rice,24,112,24,160
+Rice brown spot,Rice,24,112,24,160
+Rice leaf smut,Rice,24,112,24,160
+Soybean healthy,Soybean,8,48,9,65
+Squash powdery mildew,Squash,6,105,19,130
+Strawberry healthy,Strawberry,8,75,13,96
+Tomato Septoria leaf spot,Tomato,10,117,21,148
+Tomato late blight,Tomato,10,85,15,110
+Tomato bacterial spot,Tomato,8,86,15,109
+Tomato mold,Tomato,6,71,13,90
+Tomato early blight,Tomato,9,65,12,86
+Tomato yellow leaf curl virus,Tomato,5,59,10,74
+Tomato healthy,Tomato,8,47,8,63
+Tomato mosaic virus,Tomato,10,37,7,54

@@ -1,0 +1,167 @@
+{
+  "图片总数": 3027,
+  "类别数": 30,
+  "作物数": 14,
+  "训练集类别数": 30,
+  "训练集最大类": [
+    "Corn leaf blight",
+    152
+  ],
+  "训练集最小类": [
+    "Tomato mosaic virus",
+    37
+  ],
+  "训练集不平衡比": 4.11,
+  "训练集少于50张的类别数": 7,
+  "训练集少于50张的类别": {
+    "Grape black rot": 48,
+    "Grape healthy": 48,
+    "Soybean healthy": 48,
+    "Tomato healthy": 47,
+    "Bell pepper healthy": 45,
+    "Cherry healthy": 40,
+    "Tomato mosaic virus": 37
+  },
+  "分辨率最小宽高": [
+    71,
+    69
+  ],
+  "分辨率中位宽高": [
+    897.0,
+    750.0
+  ],
+  "分辨率最大宽高": [
+    6000,
+    6000
+  ],
+  "短边小于224": 186,
+  "短边小于224占比": 6.14,
+  "极端长宽比": 412,
+  "清晰度中位": 1006.06,
+  "清晰度P10": 331.62,
+  "清晰度低于P10张数": 303,
+  "清晰度最低类别Top5": {
+    "Rice brown spot": 328.42,
+    "Rice bacterial leaf blight": 374.3,
+    "Rice leaf smut": 422.79,
+    "Apple healthy": 861.31,
+    "Grape healthy": 904.23
+  },
+  "近重复": {
+    "图片对_距离<=2": 59,
+    "图片对_距离<=4": 90,
+    "图片对_距离<=6": 175,
+    "跨划分近重复对_距离<=4": 25,
+    "最小距离_中位": 16.0,
+    "最小距离_最小": 0,
+    "样例": [
+      {
+        "record_a": "plantdoc_71bb3f8264",
+        "label_a": "Tomato late blight",
+        "split_a": "test",
+        "record_b": "plantdoc_f1701ac8b7",
+        "label_b": "Tomato late blight",
+        "split_b": "train",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_581bd313ee",
+        "label_a": "Bell pepper spot",
+        "split_a": "train",
+        "record_b": "plantdoc_324a9d694c",
+        "label_b": "Bell pepper spot",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_03471392f4",
+        "label_a": "Tomato bacterial spot",
+        "split_a": "test",
+        "record_b": "plantdoc_78e5120d40",
+        "label_b": "Tomato bacterial spot",
+        "split_b": "train",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_3e14528441",
+        "label_a": "Corn leaf blight",
+        "split_a": "train",
+        "record_b": "plantdoc_e623693894",
+        "label_b": "Corn leaf blight",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_9d47dde22c",
+        "label_a": "Raspberry healthy",
+        "split_a": "train",
+        "record_b": "plantdoc_579a1aa0c6",
+        "label_b": "Raspberry healthy",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_5e7d02479e",
+        "label_a": "Potato late blight",
+        "split_a": "train",
+        "record_b": "plantdoc_f1ffb60268",
+        "label_b": "Tomato late blight",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_45c28e606d",
+        "label_a": "Corn leaf blight",
+        "split_a": "train",
+        "record_b": "plantdoc_5230609d6e",
+        "label_b": "Corn leaf blight",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_d527d69b83",
+        "label_a": "Tomato early blight",
+        "split_a": "train",
+        "record_b": "plantdoc_e829f347b0",
+        "label_b": "Potato early blight",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_cc96a78fee",
+        "label_a": "Tomato late blight",
+        "split_a": "train",
+        "record_b": "plantdoc_a035219b31",
+        "label_b": "Tomato early blight",
+        "split_b": "val",
+        "distance": 0
+      },
+      {
+        "record_a": "plantdoc_3c75c12e34",
+        "label_a": "Tomato Septoria leaf spot",
+        "split_a": "train",
+        "record_b": "plantdoc_9041ce3fb3",
+        "label_b": "Tomato early blight",
+        "split_b": "val",
+        "distance": 0
+      }
+    ]
+  },
+  "颜色源均值": [
+    {
+      "source": "PlantDoc",
+      "h_mean": 0.2564,
+      "s_mean": 0.4088,
+      "v_mean": 0.5735
+    },
+    {
+      "source": "RiceLeaf",
+      "h_mean": 0.1152,
+      "s_mean": 0.3535,
+      "v_mean": 0.7583
+    }
+  ],
+  "颜色源中心距离": {
+    "PlantDoc vs RiceLeaf": 0.2391
+  }
+}

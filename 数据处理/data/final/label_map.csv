@@ -1,0 +1,26 @@
+﻿label_id,label,crop,disease,healthy,n
+0,Apple healthy,Apple,healthy,True,42
+1,Apple rust,Apple,rust,False,42
+2,Apple scab,Apple,scab,False,42
+3,Bell pepper healthy,Bell pepper,healthy,True,42
+4,Bell pepper spot,Bell pepper,bacterial spot,False,42
+5,Blueberry healthy,Blueberry,healthy,True,42
+6,Corn gray leaf spot,Corn,gray leaf spot,False,39
+7,Corn leaf blight,Corn,leaf blight,False,42
+8,Corn rust,Corn,rust,False,42
+9,Grape black rot,Grape,black rot,False,42
+10,Grape healthy,Grape,healthy,True,42
+11,Peach healthy,Peach,healthy,True,42
+12,Potato early blight,Potato,early blight,False,42
+13,Potato late blight,Potato,late blight,False,41
+14,Raspberry healthy,Raspberry,healthy,True,42
+15,Soybean healthy,Soybean,healthy,True,42
+16,Squash powdery mildew,Squash,powdery mildew,False,42
+17,Strawberry healthy,Strawberry,healthy,True,42
+18,Tomato Septoria leaf spot,Tomato,Septoria leaf spot,False,42
+19,Tomato bacterial spot,Tomato,bacterial spot,False,42
+20,Tomato early blight,Tomato,early blight,False,42
+21,Tomato healthy,Tomato,healthy,True,42
+22,Tomato late blight,Tomato,late blight,False,42
+23,Tomato mold,Tomato,mold,False,42
+24,Tomato yellow leaf curl virus,Tomato,yellow leaf curl virus,False,41

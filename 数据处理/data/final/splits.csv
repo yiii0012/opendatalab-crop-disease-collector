@@ -1,0 +1,26 @@
+﻿label,test,train,val,total
+Apple healthy,6,30,6,42
+Apple rust,6,30,6,42
+Apple scab,6,30,6,42
+Bell pepper healthy,6,30,6,42
+Bell pepper spot,6,30,6,42
+Blueberry healthy,6,30,6,42
+Corn gray leaf spot,3,30,6,39
+Corn leaf blight,6,30,6,42
+Corn rust,6,30,6,42
+Grape black rot,6,30,6,42
+Grape healthy,6,30,6,42
+Peach healthy,6,30,6,42
+Potato early blight,6,30,6,42
+Potato late blight,5,30,6,41
+Raspberry healthy,6,30,6,42
+Soybean healthy,6,30,6,42
+Squash powdery mildew,6,30,6,42
+Strawberry healthy,6,30,6,42
+Tomato Septoria leaf spot,6,30,6,42
+Tomato bacterial spot,6,30,6,42
+Tomato early blight,6,30,6,42
+Tomato healthy,6,30,6,42
+Tomato late blight,6,30,6,42
+Tomato mold,6,30,6,42
+Tomato yellow leaf curl virus,5,30,6,41

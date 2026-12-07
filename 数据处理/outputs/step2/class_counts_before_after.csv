@@ -1,0 +1,32 @@
+﻿label,crop,before,after,removed
+Corn leaf blight,Corn,192,189,3
+Rice bacterial leaf blight,Rice,160,160,0
+Rice brown spot,Rice,160,160,0
+Rice leaf smut,Rice,160,160,0
+Tomato Septoria leaf spot,Tomato,151,148,3
+Squash powdery mildew,Squash,130,130,0
+Raspberry healthy,Raspberry,119,119,0
+Blueberry healthy,Blueberry,117,116,1
+Corn rust,Corn,116,116,0
+Peach healthy,Peach,112,112,0
+Potato early blight,Potato,117,110,7
+Tomato late blight,Tomato,111,110,1
+Tomato bacterial spot,Tomato,110,109,1
+Potato late blight,Potato,105,100,5
+Strawberry healthy,Strawberry,96,96,0
+Apple scab,Apple,93,93,0
+Apple healthy,Apple,91,91,0
+Tomato mold,Tomato,91,90,1
+Apple rust,Apple,89,89,0
+Tomato early blight,Tomato,88,86,2
+Tomato yellow leaf curl virus,Tomato,76,74,2
+Bell pepper spot,Bell pepper,71,71,0
+Grape healthy,Grape,69,69,0
+Corn gray leaf spot,Corn,68,65,3
+Soybean healthy,Soybean,65,65,0
+Grape black rot,Grape,64,64,0
+Tomato healthy,Tomato,63,63,0
+Bell pepper healthy,Bell pepper,61,61,0
+Cherry healthy,Cherry,57,57,0
+Tomato mosaic virus,Tomato,54,54,0
+Tomato spider mites,Tomato,2,0,2

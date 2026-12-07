@@ -1,0 +1,31 @@
+﻿label,crop,disease,healthy,n,train,val,test
+Apple healthy,Apple,healthy,True,91,70,12,9
+Apple rust,Apple,rust,False,89,67,12,10
+Apple scab,Apple,scab,False,93,71,12,10
+Bell pepper healthy,Bell pepper,healthy,True,61,45,8,8
+Bell pepper spot,Bell pepper,bacterial spot,False,71,53,9,9
+Blueberry healthy,Blueberry,healthy,True,116,90,16,10
+Cherry healthy,Cherry,healthy,True,57,40,7,10
+Corn gray leaf spot,Corn,gray leaf spot,False,65,53,9,3
+Corn leaf blight,Corn,leaf blight,False,189,152,27,10
+Corn rust,Corn,rust,False,116,90,16,10
+Grape black rot,Grape,black rot,False,64,48,8,8
+Grape healthy,Grape,healthy,True,69,48,9,12
+Peach healthy,Peach,healthy,True,112,88,15,9
+Potato early blight,Potato,early blight,False,110,88,16,6
+Potato late blight,Potato,late blight,False,100,81,14,5
+Raspberry healthy,Raspberry,healthy,True,119,95,17,7
+Rice bacterial leaf blight,Rice,bacterial leaf blight,False,160,112,24,24
+Rice brown spot,Rice,brown spot,False,160,112,24,24
+Rice leaf smut,Rice,leaf smut,False,160,112,24,24
+Soybean healthy,Soybean,healthy,True,65,48,9,8
+Squash powdery mildew,Squash,powdery mildew,False,130,105,19,6
+Strawberry healthy,Strawberry,healthy,True,96,75,13,8
+Tomato Septoria leaf spot,Tomato,Septoria leaf spot,False,148,117,21,10
+Tomato bacterial spot,Tomato,bacterial spot,False,109,86,15,8
+Tomato early blight,Tomato,early blight,False,86,65,12,9
+Tomato healthy,Tomato,healthy,True,63,47,8,8
+Tomato late blight,Tomato,late blight,False,110,85,15,10
+Tomato mold,Tomato,mold,False,90,71,13,6
+Tomato mosaic virus,Tomato,mosaic virus,False,54,37,7,10
+Tomato yellow leaf curl virus,Tomato,yellow leaf curl virus,False,74,59,10,5
