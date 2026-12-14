@@ -1,0 +1,150 @@
+{
+  "seed": 42,
+  "n_train": 750,
+  "n_val": 150,
+  "n_test": 145,
+  "n_full_classes": 25,
+  "initial_full_best": "SVM",
+  "initial_full_table": [
+    {
+      "task": "full",
+      "model": "SVM",
+      "acc": 0.4467,
+      "macro_f1": 0.4337,
+      "weighted_f1": 0.4337
+    },
+    {
+      "task": "full",
+      "model": "LogisticRegression",
+      "acc": 0.4267,
+      "macro_f1": 0.4246,
+      "weighted_f1": 0.4246
+    },
+    {
+      "task": "full",
+      "model": "KNN",
+      "acc": 0.3867,
+      "macro_f1": 0.383,
+      "weighted_f1": 0.383
+    },
+    {
+      "task": "full",
+      "model": "GaussianNB",
+      "acc": 0.38,
+      "macro_f1": 0.3723,
+      "weighted_f1": 0.3723
+    },
+    {
+      "task": "full",
+      "model": "RandomForest",
+      "acc": 0.36,
+      "macro_f1": 0.3544,
+      "weighted_f1": 0.3544
+    },
+    {
+      "task": "full",
+      "model": "DecisionTree",
+      "acc": 0.26,
+      "macro_f1": 0.2416,
+      "weighted_f1": 0.2416
+    },
+    {
+      "task": "full",
+      "model": "MajorityBaseline",
+      "acc": 0.04,
+      "macro_f1": 0.0031,
+      "weighted_f1": 0.0031
+    }
+  ],
+  "tuning": {
+    "best_C": 10.0,
+    "best_gamma": "0.001",
+    "best_macro_f1": 0.4513,
+    "best_acc": 0.4533,
+    "default_macro_f1": 0.4337
+  },
+  "cases": [
+    {
+      "kind": "correct",
+      "title": "高置信正确识别",
+      "rid": "plantdoc_1e5b1cddb0",
+      "image": "C:\\Users\\Administrator\\Desktop\\data\\crop_disease\\outputs\\ml\\cases\\correct_plantdoc_1e5b1cddb0.jpg",
+      "source_path": "C:\\Users\\Administrator\\Desktop\\data\\images\\val\\squash_powdery_mildew\\plantdoc_1e5b1cddb0.jpg",
+      "true": "Squash powdery mildew",
+      "pred": "Squash powdery mildew",
+      "conf": 0.9882,
+      "true_crop": "Squash",
+      "pred_crop": "Squash"
+    },
+    {
+      "kind": "health_error",
+      "title": "健康/病害混淆",
+      "rid": "plantdoc_0eba777179",
+      "image": "C:\\Users\\Administrator\\Desktop\\data\\crop_disease\\outputs\\ml\\cases\\health_error_plantdoc_0eba777179.jpg",
+      "source_path": "C:\\Users\\Administrator\\Desktop\\data\\images\\val\\peach_healthy\\plantdoc_0eba777179.jpg",
+      "true": "Peach healthy",
+      "pred": "Tomato yellow leaf curl virus",
+      "conf": 0.451,
+      "true_crop": "Peach",
+      "pred_crop": "Tomato"
+    },
+    {
+      "kind": "sibling_confusion",
+      "title": "同作物近缘类别混淆",
+      "rid": "plantdoc_a5ad2951ae",
+      "image": "C:\\Users\\Administrator\\Desktop\\data\\crop_disease\\outputs\\ml\\cases\\sibling_confusion_plantdoc_a5ad2951ae.jpg",
+      "source_path": "C:\\Users\\Administrator\\Desktop\\data\\images\\val\\corn_rust\\plantdoc_a5ad2951ae.jpg",
+      "true": "Corn rust",
+      "pred": "Corn gray leaf spot",
+      "conf": 0.5205,
+      "true_crop": "Corn",
+      "pred_crop": "Corn"
+    }
+  ],
+  "improvement": [
+    {
+      "scheme": "调参SVM(改进前)",
+      "acc": 0.4533,
+      "macro_f1": 0.4513,
+      "weighted_f1": 0.4513
+    },
+    {
+      "scheme": "类别权重balanced-SVM",
+      "acc": 0.4533,
+      "macro_f1": 0.4513,
+      "weighted_f1": 0.4513
+    },
+    {
+      "scheme": "SVM+RF+LR软投票",
+      "acc": 0.4267,
+      "macro_f1": 0.4195,
+      "weighted_f1": 0.4195
+    }
+  ],
+  "final_val_scheme": "调参SVM(改进前)",
+  "stability": {
+    "per_scheme": {
+      "RF默认参数": {
+        "acc_mean": 0.3747,
+        "acc_std": 0.0216,
+        "macro_f1_mean": 0.3645,
+        "macro_f1_std": 0.023
+      },
+      "调参SVM(改进前)": {
+        "acc_mean": 0.4493,
+        "acc_std": 0.0196,
+        "macro_f1_mean": 0.4501,
+        "macro_f1_std": 0.0169
+      }
+    },
+    "round_wins": {
+      "RF默认参数": 0,
+      "调参SVM(改进前)": 5
+    }
+  },
+  "test": {
+    "acc": 0.5103,
+    "macro_f1": 0.5026,
+    "weighted_f1": 0.5064
+  }
+}

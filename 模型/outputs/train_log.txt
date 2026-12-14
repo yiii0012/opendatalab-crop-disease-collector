@@ -1,0 +1,25 @@
+[环境] device = cpu
+[提示] 当前为 CPU 训练，750 张图 / 15 轮大约需要十几到几十分钟，请耐心等待。
+[数据] 作物 12 类，健康状态 2 类，细分类别 25 类
+[数据] train=750  val=150
+Epoch 01/15 (14.4s) train_loss=4.6015 | val_loss=4.1952 crop=0.393 health=0.660 full=0.213 score=0.422
+Epoch 02/15 (15.3s) train_loss=3.9331 | val_loss=3.7689 crop=0.280 health=0.573 full=0.287 score=0.380
+[阶段] 第 3 轮起解冻 backbone，lr=0.0001
+Epoch 03/15 (30.6s) train_loss=3.3113 | val_loss=3.4320 crop=0.380 health=0.687 full=0.293 score=0.453
+Epoch 04/15 (30.4s) train_loss=2.9176 | val_loss=3.1227 crop=0.447 health=0.773 full=0.340 score=0.520
+Epoch 05/15 (30.4s) train_loss=2.6527 | val_loss=3.0007 crop=0.480 health=0.800 full=0.367 score=0.549
+Epoch 06/15 (30.4s) train_loss=2.4486 | val_loss=2.8788 crop=0.527 health=0.827 full=0.387 score=0.580
+Epoch 07/15 (30.4s) train_loss=2.2386 | val_loss=2.8302 crop=0.527 health=0.833 full=0.387 score=0.582
+Epoch 08/15 (30.8s) train_loss=2.1134 | val_loss=2.7814 crop=0.573 health=0.860 full=0.407 score=0.613
+Epoch 09/15 (31.9s) train_loss=2.0492 | val_loss=2.7423 crop=0.587 health=0.853 full=0.427 score=0.622
+Epoch 10/15 (32.6s) train_loss=1.9826 | val_loss=2.7012 crop=0.600 health=0.873 full=0.453 score=0.642
+Epoch 11/15 (32.3s) train_loss=1.8905 | val_loss=2.6722 crop=0.600 health=0.860 full=0.420 score=0.627
+Epoch 12/15 (33.5s) train_loss=1.8411 | val_loss=2.6656 crop=0.607 health=0.860 full=0.433 score=0.633
+Epoch 13/15 (38.7s) train_loss=1.8328 | val_loss=2.6661 crop=0.593 health=0.867 full=0.440 score=0.633
+Epoch 14/15 (32.5s) train_loss=1.8276 | val_loss=2.6637 crop=0.587 health=0.867 full=0.433 score=0.629
+Epoch 15/15 (32.4s) train_loss=1.8123 | val_loss=2.6632 crop=0.587 health=0.867 full=0.433 score=0.629
+
+[完成] 最佳 epoch=10，综合 val score=0.6422
+[保存] 模型：C:\Users\Administrator\Desktop\data\crop_disease\outputs\best_model.pth
+[保存] 曲线：C:\Users\Administrator\Desktop\data\crop_disease\outputs\training_curves.png
+下一步：python src/evaluate.py  在测试集上评估；python src/predict.py <图片路径>  做单图推理。

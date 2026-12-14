@@ -1,0 +1,26 @@
+[步骤2] crop 初始对照完成
+[步骤2] health 初始对照完成
+[步骤2] full 初始对照完成
+[步骤3] SVM 最优 C=10.0, gamma=0.001, macroF1=0.4513
+[步骤4] 数据方案比较完成
+[步骤5] 导出 3 个案例
+[步骤6] 改进比较：
+           scheme    acc  macro_f1  weighted_f1
+      调参SVM(改进前) 0.4533    0.4513       0.4513
+类别权重balanced-SVM 0.4533    0.4513       0.4513
+    SVM+RF+LR软投票 0.4267    0.4195       0.4195
+[步骤7] 稳定性第 1/5 轮完成
+[步骤7] 稳定性第 2/5 轮完成
+[步骤7] 稳定性第 3/5 轮完成
+[步骤7] 稳定性第 4/5 轮完成
+[步骤7] 稳定性第 5/5 轮完成
+
+[完成] 全部实验结果写入 C:\Users\Administrator\Desktop\data\crop_disease\outputs\ml
+{
+  "test": {
+    "acc": 0.5103,
+    "macro_f1": 0.5026,
+    "weighted_f1": 0.5064
+  },
+  "final_scheme": "调参SVM(改进前)"
+}

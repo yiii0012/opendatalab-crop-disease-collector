@@ -1,0 +1,151 @@
+﻿rid,path,true,pred,conf,true_crop,pred_crop,true_healthy,pred_healthy
+plantdoc_069b50caf7,C:\Users\Administrator\Desktop\data\images\val\apple_healthy\plantdoc_069b50caf7.jpg,Apple healthy,Apple healthy,0.5508,Apple,Apple,True,True
+plantdoc_867389103b,C:\Users\Administrator\Desktop\data\images\val\apple_healthy\plantdoc_867389103b.jpg,Apple healthy,Apple healthy,0.706,Apple,Apple,True,True
+plantdoc_9493d54b46,C:\Users\Administrator\Desktop\data\images\val\apple_healthy\plantdoc_9493d54b46.jpg,Apple healthy,Apple healthy,0.2797,Apple,Apple,True,True
+plantdoc_d6e4a36d89,C:\Users\Administrator\Desktop\data\images\val\apple_healthy\plantdoc_d6e4a36d89.jpg,Apple healthy,Apple healthy,0.8205,Apple,Apple,True,True
+plantdoc_e23e2e3900,C:\Users\Administrator\Desktop\data\images\val\apple_healthy\plantdoc_e23e2e3900.jpg,Apple healthy,Apple healthy,0.498,Apple,Apple,True,True
+plantdoc_e2d35b04c8,C:\Users\Administrator\Desktop\data\images\val\apple_healthy\plantdoc_e2d35b04c8.jpg,Apple healthy,Grape healthy,0.1863,Apple,Grape,True,True
+plantdoc_38a43572e5,C:\Users\Administrator\Desktop\data\images\val\apple_rust\plantdoc_38a43572e5.jpg,Apple rust,Squash powdery mildew,0.1729,Apple,Squash,False,False
+plantdoc_4b358ecbd2,C:\Users\Administrator\Desktop\data\images\val\apple_rust\plantdoc_4b358ecbd2.jpg,Apple rust,Blueberry healthy,0.1982,Apple,Blueberry,False,True
+plantdoc_4ba897c2b5,C:\Users\Administrator\Desktop\data\images\val\apple_rust\plantdoc_4ba897c2b5.jpg,Apple rust,Apple rust,0.2336,Apple,Apple,False,False
+plantdoc_55003868b2,C:\Users\Administrator\Desktop\data\images\val\apple_rust\plantdoc_55003868b2.jpg,Apple rust,Apple scab,0.2292,Apple,Apple,False,False
+plantdoc_a7c4cd5760,C:\Users\Administrator\Desktop\data\images\val\apple_rust\plantdoc_a7c4cd5760.jpg,Apple rust,Apple rust,0.1257,Apple,Apple,False,False
+plantdoc_e3228bfea4,C:\Users\Administrator\Desktop\data\images\val\apple_rust\plantdoc_e3228bfea4.jpg,Apple rust,Apple rust,0.6184,Apple,Apple,False,False
+plantdoc_0bdaf47b77,C:\Users\Administrator\Desktop\data\images\val\apple_scab\plantdoc_0bdaf47b77.jpg,Apple scab,Tomato mold,0.1693,Apple,Tomato,False,False
+plantdoc_7be34abbe0,C:\Users\Administrator\Desktop\data\images\val\apple_scab\plantdoc_7be34abbe0.jpg,Apple scab,Tomato bacterial spot,0.171,Apple,Tomato,False,False
+plantdoc_9c12417f0f,C:\Users\Administrator\Desktop\data\images\val\apple_scab\plantdoc_9c12417f0f.jpg,Apple scab,Apple scab,0.255,Apple,Apple,False,False
+plantdoc_b7cc40c45d,C:\Users\Administrator\Desktop\data\images\val\apple_scab\plantdoc_b7cc40c45d.jpg,Apple scab,Apple scab,0.2721,Apple,Apple,False,False
+plantdoc_e7be10cbb0,C:\Users\Administrator\Desktop\data\images\val\apple_scab\plantdoc_e7be10cbb0.jpg,Apple scab,Apple scab,0.2041,Apple,Apple,False,False
+plantdoc_ede4f82b9b,C:\Users\Administrator\Desktop\data\images\val\apple_scab\plantdoc_ede4f82b9b.jpg,Apple scab,Apple scab,0.2979,Apple,Apple,False,False
+plantdoc_aa9c4dfdf5,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_healthy\plantdoc_aa9c4dfdf5.jpg,Bell pepper healthy,Bell pepper healthy,0.1649,Bell pepper,Bell pepper,True,True
+plantdoc_b4b7ff572e,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_healthy\plantdoc_b4b7ff572e.jpg,Bell pepper healthy,Soybean healthy,0.3081,Bell pepper,Soybean,True,True
+plantdoc_c33f105afd,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_healthy\plantdoc_c33f105afd.jpg,Bell pepper healthy,Bell pepper healthy,0.1931,Bell pepper,Bell pepper,True,True
+plantdoc_e9605f87bb,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_healthy\plantdoc_e9605f87bb.jpg,Bell pepper healthy,Bell pepper healthy,0.2784,Bell pepper,Bell pepper,True,True
+plantdoc_fac7292577,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_healthy\plantdoc_fac7292577.jpg,Bell pepper healthy,Bell pepper healthy,0.2988,Bell pepper,Bell pepper,True,True
+plantdoc_fdd8263de0,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_healthy\plantdoc_fdd8263de0.jpg,Bell pepper healthy,Bell pepper spot,0.2328,Bell pepper,Bell pepper,True,False
+plantdoc_324a9d694c,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_spot\plantdoc_324a9d694c.jpg,Bell pepper spot,Bell pepper spot,0.1512,Bell pepper,Bell pepper,False,False
+plantdoc_3d84816f4e,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_spot\plantdoc_3d84816f4e.jpg,Bell pepper spot,Tomato late blight,0.1897,Bell pepper,Tomato,False,False
+plantdoc_52db59c45e,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_spot\plantdoc_52db59c45e.jpg,Bell pepper spot,Bell pepper healthy,0.2603,Bell pepper,Bell pepper,False,True
+plantdoc_5a6dc32666,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_spot\plantdoc_5a6dc32666.jpg,Bell pepper spot,Blueberry healthy,0.1292,Bell pepper,Blueberry,False,True
+plantdoc_6dfee2b4c0,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_spot\plantdoc_6dfee2b4c0.jpg,Bell pepper spot,Tomato mold,0.2261,Bell pepper,Tomato,False,False
+plantdoc_99e792bb3a,C:\Users\Administrator\Desktop\data\images\val\bell_pepper_spot\plantdoc_99e792bb3a.jpg,Bell pepper spot,Bell pepper spot,0.1781,Bell pepper,Bell pepper,False,False
+plantdoc_084f29a2db,C:\Users\Administrator\Desktop\data\images\val\blueberry_healthy\plantdoc_084f29a2db.jpg,Blueberry healthy,Apple rust,0.2297,Blueberry,Apple,True,False
+plantdoc_255f22af0e,C:\Users\Administrator\Desktop\data\images\val\blueberry_healthy\plantdoc_255f22af0e.jpg,Blueberry healthy,Grape black rot,0.1392,Blueberry,Grape,True,False
+plantdoc_301de56e9b,C:\Users\Administrator\Desktop\data\images\val\blueberry_healthy\plantdoc_301de56e9b.jpg,Blueberry healthy,Blueberry healthy,0.2192,Blueberry,Blueberry,True,True
+plantdoc_9235d678b8,C:\Users\Administrator\Desktop\data\images\val\blueberry_healthy\plantdoc_9235d678b8.jpg,Blueberry healthy,Grape healthy,0.2386,Blueberry,Grape,True,True
+plantdoc_abd7ac561f,C:\Users\Administrator\Desktop\data\images\val\blueberry_healthy\plantdoc_abd7ac561f.jpg,Blueberry healthy,Soybean healthy,0.3563,Blueberry,Soybean,True,True
+plantdoc_d06ba4d594,C:\Users\Administrator\Desktop\data\images\val\blueberry_healthy\plantdoc_d06ba4d594.jpg,Blueberry healthy,Grape healthy,0.2158,Blueberry,Grape,True,True
+plantdoc_58b4b83b74,C:\Users\Administrator\Desktop\data\images\val\corn_gray_leaf_spot\plantdoc_58b4b83b74.jpg,Corn gray leaf spot,Corn leaf blight,0.2688,Corn,Corn,False,False
+plantdoc_7895df0ce3,C:\Users\Administrator\Desktop\data\images\val\corn_gray_leaf_spot\plantdoc_7895df0ce3.jpg,Corn gray leaf spot,Corn gray leaf spot,0.7934,Corn,Corn,False,False
+plantdoc_803cff576a,C:\Users\Administrator\Desktop\data\images\val\corn_gray_leaf_spot\plantdoc_803cff576a.jpg,Corn gray leaf spot,Corn gray leaf spot,0.6254,Corn,Corn,False,False
+plantdoc_f7f8ebb8fa,C:\Users\Administrator\Desktop\data\images\val\corn_gray_leaf_spot\plantdoc_f7f8ebb8fa.jpg,Corn gray leaf spot,Corn gray leaf spot,0.5041,Corn,Corn,False,False
+plantdoc_fafc12cffa,C:\Users\Administrator\Desktop\data\images\val\corn_gray_leaf_spot\plantdoc_fafc12cffa.jpg,Corn gray leaf spot,Corn gray leaf spot,0.2668,Corn,Corn,False,False
+plantdoc_fb0e650a73,C:\Users\Administrator\Desktop\data\images\val\corn_gray_leaf_spot\plantdoc_fb0e650a73.jpg,Corn gray leaf spot,Corn leaf blight,0.1677,Corn,Corn,False,False
+plantdoc_506efb949f,C:\Users\Administrator\Desktop\data\images\val\corn_leaf_blight\plantdoc_506efb949f.jpg,Corn leaf blight,Corn leaf blight,0.2627,Corn,Corn,False,False
+plantdoc_6df270000f,C:\Users\Administrator\Desktop\data\images\val\corn_leaf_blight\plantdoc_6df270000f.jpg,Corn leaf blight,Corn leaf blight,0.4519,Corn,Corn,False,False
+plantdoc_8e56d2d593,C:\Users\Administrator\Desktop\data\images\val\corn_leaf_blight\plantdoc_8e56d2d593.jpg,Corn leaf blight,Corn leaf blight,0.3353,Corn,Corn,False,False
+plantdoc_b7436bdf24,C:\Users\Administrator\Desktop\data\images\val\corn_leaf_blight\plantdoc_b7436bdf24.jpg,Corn leaf blight,Corn rust,0.4543,Corn,Corn,False,False
+plantdoc_d8ce8755b8,C:\Users\Administrator\Desktop\data\images\val\corn_leaf_blight\plantdoc_d8ce8755b8.jpg,Corn leaf blight,Corn leaf blight,0.3255,Corn,Corn,False,False
+plantdoc_e623693894,C:\Users\Administrator\Desktop\data\images\val\corn_leaf_blight\plantdoc_e623693894.jpg,Corn leaf blight,Corn leaf blight,0.695,Corn,Corn,False,False
+plantdoc_345f86b0f1,C:\Users\Administrator\Desktop\data\images\val\corn_rust\plantdoc_345f86b0f1.jpg,Corn rust,Corn gray leaf spot,0.4516,Corn,Corn,False,False
+plantdoc_4f221b81d3,C:\Users\Administrator\Desktop\data\images\val\corn_rust\plantdoc_4f221b81d3.jpg,Corn rust,Corn rust,0.7081,Corn,Corn,False,False
+plantdoc_71b6f0f7ec,C:\Users\Administrator\Desktop\data\images\val\corn_rust\plantdoc_71b6f0f7ec.jpg,Corn rust,Corn rust,0.7698,Corn,Corn,False,False
+plantdoc_a5ad2951ae,C:\Users\Administrator\Desktop\data\images\val\corn_rust\plantdoc_a5ad2951ae.jpg,Corn rust,Corn gray leaf spot,0.5205,Corn,Corn,False,False
+plantdoc_ad761c778f,C:\Users\Administrator\Desktop\data\images\val\corn_rust\plantdoc_ad761c778f.jpg,Corn rust,Corn rust,0.6021,Corn,Corn,False,False
+plantdoc_f407ef9865,C:\Users\Administrator\Desktop\data\images\val\corn_rust\plantdoc_f407ef9865.jpg,Corn rust,Corn rust,0.8217,Corn,Corn,False,False
+plantdoc_0e1918d40b,C:\Users\Administrator\Desktop\data\images\val\grape_black_rot\plantdoc_0e1918d40b.jpg,Grape black rot,Apple rust,0.1081,Grape,Apple,False,False
+plantdoc_1654059f80,C:\Users\Administrator\Desktop\data\images\val\grape_black_rot\plantdoc_1654059f80.jpg,Grape black rot,Tomato bacterial spot,0.1408,Grape,Tomato,False,False
+plantdoc_858a1c786a,C:\Users\Administrator\Desktop\data\images\val\grape_black_rot\plantdoc_858a1c786a.jpg,Grape black rot,Grape healthy,0.3558,Grape,Grape,False,True
+plantdoc_a6db579076,C:\Users\Administrator\Desktop\data\images\val\grape_black_rot\plantdoc_a6db579076.jpg,Grape black rot,Potato early blight,0.198,Grape,Potato,False,False
+plantdoc_cae3a56393,C:\Users\Administrator\Desktop\data\images\val\grape_black_rot\plantdoc_cae3a56393.jpg,Grape black rot,Tomato early blight,0.2345,Grape,Tomato,False,False
+plantdoc_fb7d6f0f5a,C:\Users\Administrator\Desktop\data\images\val\grape_black_rot\plantdoc_fb7d6f0f5a.jpg,Grape black rot,Blueberry healthy,0.1498,Grape,Blueberry,False,True
+plantdoc_053e424ab0,C:\Users\Administrator\Desktop\data\images\val\grape_healthy\plantdoc_053e424ab0.jpg,Grape healthy,Tomato healthy,0.1819,Grape,Tomato,True,True
+plantdoc_46bc5335a6,C:\Users\Administrator\Desktop\data\images\val\grape_healthy\plantdoc_46bc5335a6.jpg,Grape healthy,Tomato healthy,0.3078,Grape,Tomato,True,True
+plantdoc_594a595abe,C:\Users\Administrator\Desktop\data\images\val\grape_healthy\plantdoc_594a595abe.jpg,Grape healthy,Grape healthy,0.6877,Grape,Grape,True,True
+plantdoc_98054b96fd,C:\Users\Administrator\Desktop\data\images\val\grape_healthy\plantdoc_98054b96fd.jpg,Grape healthy,Tomato bacterial spot,0.1691,Grape,Tomato,True,False
+plantdoc_c19bd12ba5,C:\Users\Administrator\Desktop\data\images\val\grape_healthy\plantdoc_c19bd12ba5.jpg,Grape healthy,Grape healthy,0.6224,Grape,Grape,True,True
+plantdoc_fd22396266,C:\Users\Administrator\Desktop\data\images\val\grape_healthy\plantdoc_fd22396266.jpg,Grape healthy,Grape healthy,0.2115,Grape,Grape,True,True
+plantdoc_04dab8eb59,C:\Users\Administrator\Desktop\data\images\val\peach_healthy\plantdoc_04dab8eb59.jpg,Peach healthy,Bell pepper spot,0.1126,Peach,Bell pepper,True,False
+plantdoc_0eba777179,C:\Users\Administrator\Desktop\data\images\val\peach_healthy\plantdoc_0eba777179.jpg,Peach healthy,Tomato yellow leaf curl virus,0.451,Peach,Tomato,True,False
+plantdoc_542a114a0e,C:\Users\Administrator\Desktop\data\images\val\peach_healthy\plantdoc_542a114a0e.jpg,Peach healthy,Peach healthy,0.6241,Peach,Peach,True,True
+plantdoc_610cd7124f,C:\Users\Administrator\Desktop\data\images\val\peach_healthy\plantdoc_610cd7124f.jpg,Peach healthy,Peach healthy,0.2044,Peach,Peach,True,True
+plantdoc_69a5081006,C:\Users\Administrator\Desktop\data\images\val\peach_healthy\plantdoc_69a5081006.jpg,Peach healthy,Peach healthy,0.4162,Peach,Peach,True,True
+plantdoc_9b535403d7,C:\Users\Administrator\Desktop\data\images\val\peach_healthy\plantdoc_9b535403d7.jpg,Peach healthy,Peach healthy,0.8294,Peach,Peach,True,True
+plantdoc_55fac197af,C:\Users\Administrator\Desktop\data\images\val\potato_early_blight\plantdoc_55fac197af.jpg,Potato early blight,Apple scab,0.1235,Potato,Apple,False,False
+plantdoc_6b8d63fe46,C:\Users\Administrator\Desktop\data\images\val\potato_early_blight\plantdoc_6b8d63fe46.jpg,Potato early blight,Potato late blight,0.1497,Potato,Potato,False,False
+plantdoc_8fb6f12f7d,C:\Users\Administrator\Desktop\data\images\val\potato_early_blight\plantdoc_8fb6f12f7d.jpg,Potato early blight,Potato early blight,0.1659,Potato,Potato,False,False
+plantdoc_a51a125d71,C:\Users\Administrator\Desktop\data\images\val\potato_early_blight\plantdoc_a51a125d71.jpg,Potato early blight,Potato late blight,0.1485,Potato,Potato,False,False
+plantdoc_b805ce8fb7,C:\Users\Administrator\Desktop\data\images\val\potato_early_blight\plantdoc_b805ce8fb7.jpg,Potato early blight,Tomato late blight,0.157,Potato,Tomato,False,False
+plantdoc_e829f347b0,C:\Users\Administrator\Desktop\data\images\val\potato_early_blight\plantdoc_e829f347b0.jpg,Potato early blight,Tomato early blight,0.4108,Potato,Tomato,False,False
+plantdoc_171d304e92,C:\Users\Administrator\Desktop\data\images\val\potato_late_blight\plantdoc_171d304e92.jpg,Potato late blight,Tomato Septoria leaf spot,0.2781,Potato,Tomato,False,False
+plantdoc_49e362383c,C:\Users\Administrator\Desktop\data\images\val\potato_late_blight\plantdoc_49e362383c.jpg,Potato late blight,Tomato yellow leaf curl virus,0.2218,Potato,Tomato,False,False
+plantdoc_793740cb38,C:\Users\Administrator\Desktop\data\images\val\potato_late_blight\plantdoc_793740cb38.jpg,Potato late blight,Apple scab,0.164,Potato,Apple,False,False
+plantdoc_d5f593afb3,C:\Users\Administrator\Desktop\data\images\val\potato_late_blight\plantdoc_d5f593afb3.jpg,Potato late blight,Tomato bacterial spot,0.1166,Potato,Tomato,False,False
+plantdoc_df5f9d8dd4,C:\Users\Administrator\Desktop\data\images\val\potato_late_blight\plantdoc_df5f9d8dd4.jpg,Potato late blight,Potato early blight,0.1218,Potato,Potato,False,False
+plantdoc_f214f2b883,C:\Users\Administrator\Desktop\data\images\val\potato_late_blight\plantdoc_f214f2b883.jpg,Potato late blight,Potato early blight,0.2083,Potato,Potato,False,False
+plantdoc_0aab7df0ea,C:\Users\Administrator\Desktop\data\images\val\raspberry_healthy\plantdoc_0aab7df0ea.jpg,Raspberry healthy,Strawberry healthy,0.2516,Raspberry,Strawberry,True,True
+plantdoc_4c863d3f0a,C:\Users\Administrator\Desktop\data\images\val\raspberry_healthy\plantdoc_4c863d3f0a.jpg,Raspberry healthy,Raspberry healthy,0.1901,Raspberry,Raspberry,True,True
+plantdoc_873da1e660,C:\Users\Administrator\Desktop\data\images\val\raspberry_healthy\plantdoc_873da1e660.jpg,Raspberry healthy,Raspberry healthy,0.3309,Raspberry,Raspberry,True,True
+plantdoc_a207f89ee5,C:\Users\Administrator\Desktop\data\images\val\raspberry_healthy\plantdoc_a207f89ee5.jpg,Raspberry healthy,Grape healthy,0.3694,Raspberry,Grape,True,True
+plantdoc_aad07b607d,C:\Users\Administrator\Desktop\data\images\val\raspberry_healthy\plantdoc_aad07b607d.jpg,Raspberry healthy,Strawberry healthy,0.445,Raspberry,Strawberry,True,True
+plantdoc_f4bdd0b0b7,C:\Users\Administrator\Desktop\data\images\val\raspberry_healthy\plantdoc_f4bdd0b0b7.jpg,Raspberry healthy,Raspberry healthy,0.1371,Raspberry,Raspberry,True,True
+plantdoc_43f1f32737,C:\Users\Administrator\Desktop\data\images\val\soybean_healthy\plantdoc_43f1f32737.jpg,Soybean healthy,Tomato yellow leaf curl virus,0.1481,Soybean,Tomato,True,False
+plantdoc_4a4c1698f1,C:\Users\Administrator\Desktop\data\images\val\soybean_healthy\plantdoc_4a4c1698f1.jpg,Soybean healthy,Potato late blight,0.1601,Soybean,Potato,True,False
+plantdoc_86857f4934,C:\Users\Administrator\Desktop\data\images\val\soybean_healthy\plantdoc_86857f4934.jpg,Soybean healthy,Soybean healthy,0.8374,Soybean,Soybean,True,True
+plantdoc_8a067afa69,C:\Users\Administrator\Desktop\data\images\val\soybean_healthy\plantdoc_8a067afa69.jpg,Soybean healthy,Potato late blight,0.1693,Soybean,Potato,True,False
+plantdoc_afcb90b8e1,C:\Users\Administrator\Desktop\data\images\val\soybean_healthy\plantdoc_afcb90b8e1.jpg,Soybean healthy,Soybean healthy,0.5698,Soybean,Soybean,True,True
+plantdoc_e8b22b8527,C:\Users\Administrator\Desktop\data\images\val\soybean_healthy\plantdoc_e8b22b8527.jpg,Soybean healthy,Soybean healthy,0.302,Soybean,Soybean,True,True
+plantdoc_1e5b1cddb0,C:\Users\Administrator\Desktop\data\images\val\squash_powdery_mildew\plantdoc_1e5b1cddb0.jpg,Squash powdery mildew,Squash powdery mildew,0.9882,Squash,Squash,False,False
+plantdoc_5029949bd2,C:\Users\Administrator\Desktop\data\images\val\squash_powdery_mildew\plantdoc_5029949bd2.jpg,Squash powdery mildew,Squash powdery mildew,0.1546,Squash,Squash,False,False
+plantdoc_594acf6535,C:\Users\Administrator\Desktop\data\images\val\squash_powdery_mildew\plantdoc_594acf6535.jpg,Squash powdery mildew,Squash powdery mildew,0.639,Squash,Squash,False,False
+plantdoc_a73799a517,C:\Users\Administrator\Desktop\data\images\val\squash_powdery_mildew\plantdoc_a73799a517.jpg,Squash powdery mildew,Squash powdery mildew,0.5637,Squash,Squash,False,False
+plantdoc_e0e704bf15,C:\Users\Administrator\Desktop\data\images\val\squash_powdery_mildew\plantdoc_e0e704bf15.jpg,Squash powdery mildew,Squash powdery mildew,0.8785,Squash,Squash,False,False
+plantdoc_f51f5dc0f4,C:\Users\Administrator\Desktop\data\images\val\squash_powdery_mildew\plantdoc_f51f5dc0f4.jpg,Squash powdery mildew,Tomato Septoria leaf spot,0.2166,Squash,Tomato,False,False
+plantdoc_0804aca26e,C:\Users\Administrator\Desktop\data\images\val\strawberry_healthy\plantdoc_0804aca26e.jpg,Strawberry healthy,Strawberry healthy,0.8145,Strawberry,Strawberry,True,True
+plantdoc_698c8c73d9,C:\Users\Administrator\Desktop\data\images\val\strawberry_healthy\plantdoc_698c8c73d9.jpg,Strawberry healthy,Strawberry healthy,0.6418,Strawberry,Strawberry,True,True
+plantdoc_6edf060c3d,C:\Users\Administrator\Desktop\data\images\val\strawberry_healthy\plantdoc_6edf060c3d.jpg,Strawberry healthy,Strawberry healthy,0.5377,Strawberry,Strawberry,True,True
+plantdoc_7059de3396,C:\Users\Administrator\Desktop\data\images\val\strawberry_healthy\plantdoc_7059de3396.jpg,Strawberry healthy,Raspberry healthy,0.1266,Strawberry,Raspberry,True,True
+plantdoc_7868b43752,C:\Users\Administrator\Desktop\data\images\val\strawberry_healthy\plantdoc_7868b43752.jpg,Strawberry healthy,Strawberry healthy,0.8187,Strawberry,Strawberry,True,True
+plantdoc_9e50f20ccf,C:\Users\Administrator\Desktop\data\images\val\strawberry_healthy\plantdoc_9e50f20ccf.jpg,Strawberry healthy,Strawberry healthy,0.7171,Strawberry,Strawberry,True,True
+plantdoc_00f91468b7,C:\Users\Administrator\Desktop\data\images\val\tomato_septoria_leaf_spot\plantdoc_00f91468b7.jpg,Tomato Septoria leaf spot,Bell pepper healthy,0.1248,Tomato,Bell pepper,False,True
+plantdoc_4031d812d7,C:\Users\Administrator\Desktop\data\images\val\tomato_septoria_leaf_spot\plantdoc_4031d812d7.jpg,Tomato Septoria leaf spot,Bell pepper healthy,0.1773,Tomato,Bell pepper,False,True
+plantdoc_67d135056c,C:\Users\Administrator\Desktop\data\images\val\tomato_septoria_leaf_spot\plantdoc_67d135056c.jpg,Tomato Septoria leaf spot,Tomato mold,0.1869,Tomato,Tomato,False,False
+plantdoc_75a09c275d,C:\Users\Administrator\Desktop\data\images\val\tomato_septoria_leaf_spot\plantdoc_75a09c275d.jpg,Tomato Septoria leaf spot,Bell pepper healthy,0.1361,Tomato,Bell pepper,False,True
+plantdoc_c4666f7940,C:\Users\Administrator\Desktop\data\images\val\tomato_septoria_leaf_spot\plantdoc_c4666f7940.jpg,Tomato Septoria leaf spot,Tomato Septoria leaf spot,0.3413,Tomato,Tomato,False,False
+plantdoc_f88d519340,C:\Users\Administrator\Desktop\data\images\val\tomato_septoria_leaf_spot\plantdoc_f88d519340.jpg,Tomato Septoria leaf spot,Tomato early blight,0.2275,Tomato,Tomato,False,False
+plantdoc_0c5b883145,C:\Users\Administrator\Desktop\data\images\val\tomato_bacterial_spot\plantdoc_0c5b883145.jpg,Tomato bacterial spot,Tomato bacterial spot,0.1773,Tomato,Tomato,False,False
+plantdoc_7320c9d188,C:\Users\Administrator\Desktop\data\images\val\tomato_bacterial_spot\plantdoc_7320c9d188.jpg,Tomato bacterial spot,Tomato Septoria leaf spot,0.2355,Tomato,Tomato,False,False
+plantdoc_910d313766,C:\Users\Administrator\Desktop\data\images\val\tomato_bacterial_spot\plantdoc_910d313766.jpg,Tomato bacterial spot,Tomato yellow leaf curl virus,0.2877,Tomato,Tomato,False,False
+plantdoc_aa8dc27d9f,C:\Users\Administrator\Desktop\data\images\val\tomato_bacterial_spot\plantdoc_aa8dc27d9f.jpg,Tomato bacterial spot,Apple scab,0.1668,Tomato,Apple,False,False
+plantdoc_c48de8bf47,C:\Users\Administrator\Desktop\data\images\val\tomato_bacterial_spot\plantdoc_c48de8bf47.jpg,Tomato bacterial spot,Tomato early blight,0.2628,Tomato,Tomato,False,False
+plantdoc_d82d46f505,C:\Users\Administrator\Desktop\data\images\val\tomato_bacterial_spot\plantdoc_d82d46f505.jpg,Tomato bacterial spot,Potato late blight,0.1772,Tomato,Potato,False,False
+plantdoc_03c6180ad1,C:\Users\Administrator\Desktop\data\images\val\tomato_early_blight\plantdoc_03c6180ad1.jpg,Tomato early blight,Potato early blight,0.2049,Tomato,Potato,False,False
+plantdoc_1c1f20434f,C:\Users\Administrator\Desktop\data\images\val\tomato_early_blight\plantdoc_1c1f20434f.jpg,Tomato early blight,Bell pepper healthy,0.1381,Tomato,Bell pepper,False,True
+plantdoc_63dd541993,C:\Users\Administrator\Desktop\data\images\val\tomato_early_blight\plantdoc_63dd541993.jpg,Tomato early blight,Tomato early blight,0.2089,Tomato,Tomato,False,False
+plantdoc_a035219b31,C:\Users\Administrator\Desktop\data\images\val\tomato_early_blight\plantdoc_a035219b31.jpg,Tomato early blight,Tomato healthy,0.1554,Tomato,Tomato,False,True
+plantdoc_a75297aff3,C:\Users\Administrator\Desktop\data\images\val\tomato_early_blight\plantdoc_a75297aff3.jpg,Tomato early blight,Blueberry healthy,0.1959,Tomato,Blueberry,False,True
+plantdoc_adc798a6f1,C:\Users\Administrator\Desktop\data\images\val\tomato_early_blight\plantdoc_adc798a6f1.jpg,Tomato early blight,Tomato Septoria leaf spot,0.3209,Tomato,Tomato,False,False
+plantdoc_5b2f1abbd4,C:\Users\Administrator\Desktop\data\images\val\tomato_healthy\plantdoc_5b2f1abbd4.jpg,Tomato healthy,Tomato healthy,0.311,Tomato,Tomato,True,True
+plantdoc_6669978c64,C:\Users\Administrator\Desktop\data\images\val\tomato_healthy\plantdoc_6669978c64.jpg,Tomato healthy,Tomato bacterial spot,0.184,Tomato,Tomato,True,False
+plantdoc_66ad587def,C:\Users\Administrator\Desktop\data\images\val\tomato_healthy\plantdoc_66ad587def.jpg,Tomato healthy,Grape healthy,0.336,Tomato,Grape,True,True
+plantdoc_9e270fecb7,C:\Users\Administrator\Desktop\data\images\val\tomato_healthy\plantdoc_9e270fecb7.jpg,Tomato healthy,Tomato bacterial spot,0.154,Tomato,Tomato,True,False
+plantdoc_bedcedb8ed,C:\Users\Administrator\Desktop\data\images\val\tomato_healthy\plantdoc_bedcedb8ed.jpg,Tomato healthy,Tomato healthy,0.3049,Tomato,Tomato,True,True
+plantdoc_dd2a681c07,C:\Users\Administrator\Desktop\data\images\val\tomato_healthy\plantdoc_dd2a681c07.jpg,Tomato healthy,Bell pepper healthy,0.2994,Tomato,Bell pepper,True,True
+plantdoc_0cc4b8d1fb,C:\Users\Administrator\Desktop\data\images\val\tomato_late_blight\plantdoc_0cc4b8d1fb.jpg,Tomato late blight,Potato late blight,0.2085,Tomato,Potato,False,False
+plantdoc_184f3d3fe7,C:\Users\Administrator\Desktop\data\images\val\tomato_late_blight\plantdoc_184f3d3fe7.jpg,Tomato late blight,Tomato late blight,0.1837,Tomato,Tomato,False,False
+plantdoc_59b1cf5825,C:\Users\Administrator\Desktop\data\images\val\tomato_late_blight\plantdoc_59b1cf5825.jpg,Tomato late blight,Potato late blight,0.1367,Tomato,Potato,False,False
+plantdoc_6f05b1ba0e,C:\Users\Administrator\Desktop\data\images\val\tomato_late_blight\plantdoc_6f05b1ba0e.jpg,Tomato late blight,Bell pepper spot,0.152,Tomato,Bell pepper,False,False
+plantdoc_bbcdb44dd4,C:\Users\Administrator\Desktop\data\images\val\tomato_late_blight\plantdoc_bbcdb44dd4.jpg,Tomato late blight,Potato late blight,0.2589,Tomato,Potato,False,False
+plantdoc_d346ea538d,C:\Users\Administrator\Desktop\data\images\val\tomato_late_blight\plantdoc_d346ea538d.jpg,Tomato late blight,Potato late blight,0.1914,Tomato,Potato,False,False
+plantdoc_207a4c33f3,C:\Users\Administrator\Desktop\data\images\val\tomato_mold\plantdoc_207a4c33f3.jpg,Tomato mold,Tomato mold,0.1798,Tomato,Tomato,False,False
+plantdoc_2f81a1799d,C:\Users\Administrator\Desktop\data\images\val\tomato_mold\plantdoc_2f81a1799d.jpg,Tomato mold,Apple scab,0.2441,Tomato,Apple,False,False
+plantdoc_48c950f0a7,C:\Users\Administrator\Desktop\data\images\val\tomato_mold\plantdoc_48c950f0a7.jpg,Tomato mold,Tomato mold,0.2337,Tomato,Tomato,False,False
+plantdoc_5a9a05e665,C:\Users\Administrator\Desktop\data\images\val\tomato_mold\plantdoc_5a9a05e665.jpg,Tomato mold,Tomato bacterial spot,0.1546,Tomato,Tomato,False,False
+plantdoc_77f7324d23,C:\Users\Administrator\Desktop\data\images\val\tomato_mold\plantdoc_77f7324d23.jpg,Tomato mold,Tomato healthy,0.0924,Tomato,Tomato,False,True
+plantdoc_a2ce1b31e5,C:\Users\Administrator\Desktop\data\images\val\tomato_mold\plantdoc_a2ce1b31e5.jpg,Tomato mold,Tomato Septoria leaf spot,0.1411,Tomato,Tomato,False,False
+plantdoc_0fdb151a18,C:\Users\Administrator\Desktop\data\images\val\tomato_yellow_leaf_curl_virus\plantdoc_0fdb151a18.jpg,Tomato yellow leaf curl virus,Tomato bacterial spot,0.1391,Tomato,Tomato,False,False
+plantdoc_283c0e7f1c,C:\Users\Administrator\Desktop\data\images\val\tomato_yellow_leaf_curl_virus\plantdoc_283c0e7f1c.jpg,Tomato yellow leaf curl virus,Tomato yellow leaf curl virus,0.5419,Tomato,Tomato,False,False
+plantdoc_5b4163adb2,C:\Users\Administrator\Desktop\data\images\val\tomato_yellow_leaf_curl_virus\plantdoc_5b4163adb2.jpg,Tomato yellow leaf curl virus,Tomato yellow leaf curl virus,0.4656,Tomato,Tomato,False,False
+plantdoc_66a040b8ef,C:\Users\Administrator\Desktop\data\images\val\tomato_yellow_leaf_curl_virus\plantdoc_66a040b8ef.jpg,Tomato yellow leaf curl virus,Tomato early blight,0.1539,Tomato,Tomato,False,False
+plantdoc_911d9730f5,C:\Users\Administrator\Desktop\data\images\val\tomato_yellow_leaf_curl_virus\plantdoc_911d9730f5.jpg,Tomato yellow leaf curl virus,Tomato yellow leaf curl virus,0.2361,Tomato,Tomato,False,False
+plantdoc_9e7631424c,C:\Users\Administrator\Desktop\data\images\val\tomato_yellow_leaf_curl_virus\plantdoc_9e7631424c.jpg,Tomato yellow leaf curl virus,Tomato yellow leaf curl virus,0.4443,Tomato,Tomato,False,False

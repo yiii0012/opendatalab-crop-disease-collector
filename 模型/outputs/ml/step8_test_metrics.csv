@@ -1,0 +1,2 @@
+﻿task,scheme,acc,macro_f1,weighted_f1
+full,调参SVM(改进前),0.5103,0.5026,0.5064
