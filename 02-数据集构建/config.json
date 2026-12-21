@@ -15,14 +15,14 @@
     {
       "name": "PlantDoc",
       "kind": "split_folder",
-      "root": "C:\\Users\\Administrator\\Downloads\\PlantDoc-Dataset-master\\PlantDoc-Dataset-master",
+      "root": "data/raw/PlantDoc",
       "enabled": true,
       "note": "田间拍摄，13 种作物，官方 train/test 划分"
     },
     {
       "name": "RiceLeaf",
       "kind": "class_folder",
-      "root": "C:\\Users\\Administrator\\Downloads\\3-class-riceleafdisease",
+      "root": "data/raw/RiceLeaf",
       "enabled": true,
       "note": "水稻 3 类，每类 40 张原图 + 3 个几何变体，按原图分组划分",
       "group_suffixes": [

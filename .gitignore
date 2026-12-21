@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+/04-软件交付/build/
+/04-软件交付/dist/
+/02-数据集构建/data/raw/
+/02-数据集构建/data/clean/
+/02-数据集构建/data/augmented/

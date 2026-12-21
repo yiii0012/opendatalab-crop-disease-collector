@@ -1,0 +1,47 @@
+{
+  "crop_classes": [
+    "Apple",
+    "Bell pepper",
+    "Blueberry",
+    "Corn",
+    "Grape",
+    "Peach",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+  ],
+  "health_classes": [
+    "diseased",
+    "healthy"
+  ],
+  "full_classes": [
+    "Apple healthy",
+    "Apple rust",
+    "Apple scab",
+    "Bell pepper healthy",
+    "Bell pepper spot",
+    "Blueberry healthy",
+    "Corn gray leaf spot",
+    "Corn leaf blight",
+    "Corn rust",
+    "Grape black rot",
+    "Grape healthy",
+    "Peach healthy",
+    "Potato early blight",
+    "Potato late blight",
+    "Raspberry healthy",
+    "Soybean healthy",
+    "Squash powdery mildew",
+    "Strawberry healthy",
+    "Tomato Septoria leaf spot",
+    "Tomato bacterial spot",
+    "Tomato early blight",
+    "Tomato healthy",
+    "Tomato late blight",
+    "Tomato mold",
+    "Tomato yellow leaf curl virus"
+  ]
+}

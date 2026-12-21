@@ -1,21 +1,10 @@
 # -*- coding: utf-8 -*-
-"""全局路径与训练超参数配置。
-
-目录约定（脚本自动推导，也可用环境变量 CROP_DATA_ROOT 覆盖）：
-    data/
-      manifest.csv          # 数据清单（含 crop / disease / healthy / image_path）
-      label_map.csv         # 25 个细分类别映射
-      images/{train,val,test}/<label_slug>/*.jpg
-      crop_disease/         # 本项目目录
-        outputs/            # 模型、曲线、评估报告
-        src/
-"""
+"""数据目录与训练超参数。默认读取第二阶段最终集，也可设置 CROP_DATA_ROOT。"""
 import os
 from pathlib import Path
 
-# crop_disease/src/config.py -> parents[0]=src, [1]=crop_disease, [2]=data
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-DEFAULT_DATA_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_DATA_ROOT = PROJECT_DIR.parent / "02-数据集构建" / "data" / "final"
 
 DATA_ROOT = Path(os.environ.get("CROP_DATA_ROOT", str(DEFAULT_DATA_ROOT)))
 MANIFEST_PATH = DATA_ROOT / "manifest.csv"
