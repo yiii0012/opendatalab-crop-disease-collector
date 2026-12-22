@@ -11,7 +11,7 @@ import pandas as pd
 
 from .common import (
     IMAGE_EXTS, data_dir, fmt_int, human_mb, load_config, md5_file, md_table,
-    out_dir, pct, read_image_info, setup_matplotlib, write_csv, write_json,
+    out_dir, pct, read_image_info, resolve, setup_matplotlib, write_csv, write_json,
 )
 from .labels import get_label, is_known, rice_group_stem
 
@@ -83,7 +83,7 @@ def scan_sources(cfg: dict) -> pd.DataFrame:
     for source in cfg["sources"]:
         if not source.get("enabled", True):
             continue
-        root = Path(source["root"])
+        root = resolve(source["root"])
         if not root.exists():
             raise FileNotFoundError(f"数据源不存在：{root}")
         if source["kind"] == "split_folder":

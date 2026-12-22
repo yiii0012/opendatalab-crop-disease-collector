@@ -6,8 +6,9 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import f1_score, accuracy_score
 
-z = np.load(r"C:\Users\Administrator\Desktop\data\crop_disease\outputs\ml\features.npz",
-            allow_pickle=True)
+from config import OUTPUT_DIR
+
+z = np.load(OUTPUT_DIR / "ml" / "features.npz", allow_pickle=True)
 names = list(z["full_classes"].astype(str))
 
 Xtr, Xva, Xte = z["X_deep_train"], z["X_deep_val"], z["X_deep_test"]

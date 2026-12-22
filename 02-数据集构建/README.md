@@ -1,13 +1,11 @@
-# 农产品叶片病害识别 · 数据集构建流水线（指南二 · 一/二/三）
+# 02 数据集构建
 
-本仓库实现《机器学习实战项目指南（二）》"一、分步实施要求"的全部 7 步，并产出"二、数据集报告要求"的 HTML 报告。
-最终建模数据集以用户提供的 **PlantDoc**（`C:\Users\Administrator\Downloads\PlantDoc-Dataset-master`）为准；
-RiceLeaf 仅作为多源整合与域差异的对照源，不进入最终数据集。
+本阶段实现数据盘点、清洗、整合、探索、候选集比较、最终集保存与核验。最终建模小样来自 PlantDoc，RiceLeaf 用于多源整合与域差异对照。仓库已包含最终数据集，训练时可直接读取。
 
 ## 目录结构
 
 ```
-plantdoc_pipeline/
+02-数据集构建/
 ├─ run_pipeline.py            # 一键运行 7 步（可 --from-step / --to-step / --report）
 ├─ config.json                # 数据源路径、抽样上限、划分比例、最终尺寸
 ├─ requirements.txt
@@ -38,14 +36,16 @@ plantdoc_pipeline/
 Windows + Python 3.10+（验证 3.12）。依赖见 `requirements.txt`。
 
 ```powershell
-cd plantdoc_pipeline
+Set-Location '.\02-数据集构建'
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple/
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 ## 运行
 
-完整 7 步 + 报告：
+从原始图片完整重建时，将 PlantDoc 的 train/test 目录和 RiceLeaf 类别目录放在 config.json 指定的位置，或编辑 sources.root 指向本机路径。相对路径以本阶段目录为基准。获取 PlantDoc 的脚本见 [01-选题与采集](../01-选题与采集/README.md)。
+
+完整运行 7 个步骤并生成报告：
 
 ```powershell
 .\.venv\Scripts\python.exe run_pipeline.py --report
@@ -82,7 +82,8 @@ label, split = row["label"], row["split"]
 - 候选（小样）：C1 1,134 / C2 1,129 / C3 1,045 / C4 895 / C5 1,295 张。
 - 最终：**C3_核心类小样**，1,045 张、25 类，train 750 / val 150 / test 145，224×224 letterbox，核验 PASS。
 
-## 提交
+## 数据集文档
 
-- 代码仓库：https://github.com/yiii0012/opendatalab-crop-disease-collector （代码 + 本 README 上传至此）。
-- 报告：`reports/dataset_report.html`（自包含，含四部分与图表），抬头已附仓库链接。
+- [最终数据集说明](data/final/dataset_card.md)
+- [数据集报告](reports/dataset_report.html)
+- [项目总览](../README.md)
