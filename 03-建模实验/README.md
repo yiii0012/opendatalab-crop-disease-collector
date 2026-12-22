@@ -46,4 +46,4 @@ python src\train_disease.py --data '..\02-数据集构建\data\final' --baseline
 | 健康／病害 | 88.97% | 91.72% |
 | 25 类细分类 | 46.90% | 51.72% |
 
-[详细评估](outputs/disease_metrics.json)记录准确率、Macro-F1 和所选参数。应用使用的 ONNX 权重及标签位于 [软件交付目录](../04-软件交付/app/models/)。
+[详细评估](outputs/disease_metrics.json)记录准确率、Macro-F1 和所选参数。桌面应用可通过 [Windows 安装包](../04-软件交付/田间识别.exe) 安装。
